@@ -1,0 +1,11 @@
+{
+  "firstname": "Large",
+  "lastname": "Payload",
+  "totalprice": 500,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-06-01",
+    "checkout": "2026-06-05"
+  },
+  "additionalneeds": "{{ADDITIONAL_NEEDS}}"
+}

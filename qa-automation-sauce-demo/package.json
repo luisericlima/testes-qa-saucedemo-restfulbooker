@@ -1,0 +1,19 @@
+{
+  "name": "qa-automation-cypress-sauce-demo",
+  "version": "1.0.0",
+  "description": "Automação de Testes - Sauce Demo - Cypress",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run --browser electron",
+    "cypress:run:autenticacao": "cypress run --spec 'cypress/e2e/auth/**/*.cy.js' --browser electron",
+    "cypress:run:produtos": "cypress run --spec 'cypress/e2e/produtos/**/*.cy.js' --browser electron",
+    "cypress:run:carrinho": "cypress run --spec 'cypress/e2e/carrinho/**/*.cy.js' --browser electron",
+    "cypress:run:checkout": "cypress run --spec 'cypress/e2e/checkout/**/*.cy.js' --browser electron",
+    "cypress:run:navegacao": "cypress run --spec 'cypress/e2e/navegacao/**/*.cy.js' --browser electron",
+    "cypress:run:responsividade": "cypress run --spec 'cypress/e2e/responsividade/**/*.cy.js' --browser electron",
+    "cypress:run:acessibilidade": "cypress run --spec 'cypress/e2e/acessibilidade/**/*.cy.js' --browser electron"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}

@@ -1,0 +1,6 @@
+target/
+*.class
+
+surefire-reports/
+
+.idea/

@@ -1,0 +1,10 @@
+{
+  "firstname": "' OR '1'='1",
+  "lastname": "Test",
+  "totalprice": 100,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-06-01",
+    "checkout": "2026-06-05"
+  }
+}
